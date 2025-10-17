@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-mustang",
-      "description": "A modern red Mustang GT driving on a scenic road.",
+      "description": "A modern black and red Mustang GT driving on a scenic road.",
       "imageUrl": "https://picsum.photos/seed/mustang1/1200/600",
-      "imageHint": "red mustang"
+      "imageHint": "black red mustang"
     },
     {
       "id": "gallery-1",
