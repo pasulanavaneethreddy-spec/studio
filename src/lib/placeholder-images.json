@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-mustang",
+      "description": "A modern red Mustang GT driving on a scenic road.",
+      "imageUrl": "https://picsum.photos/seed/mustang1/1200/600",
+      "imageHint": "red mustang"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A classic 1965 Ford Mustang convertible.",
+      "imageUrl": "https://picsum.photos/seed/mustang2/600/400",
+      "imageHint": "classic mustang"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A powerful Shelby GT500 on a racetrack.",
+      "imageUrl": "https://picsum.photos/seed/mustang3/600/400",
+      "imageHint": "shelby gt500"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A sleek, modern Ford Mustang Mach-E.",
+      "imageUrl": "https://picsum.photos/seed/mustang4/600/400",
+      "imageHint": "mustang mach-e"
+    },
+    {
+      "id": "gallery-4",
+      "description": "A vintage 1969 Boss 429 Mustang.",
+      "imageUrl": "https://picsum.photos/seed/mustang5/600/400",
+      "imageHint": "boss 429"
+    },
+    {
+      "id": "gallery-5",
+      "description": "A blue Ford Mustang with racing stripes.",
+      "imageUrl": "https://picsum.photos/seed/mustang6/600/400",
+      "imageHint": "blue mustang"
+    },
+    {
+      "id": "gallery-6",
+      "description": "The interior of a modern Mustang, showing the dashboard and steering wheel.",
+      "imageUrl": "https://picsum.photos/seed/mustang7/600/400",
+      "imageHint": "mustang interior"
+    }
+  ]
 }
