@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-mustang",
-      "description": "A modern black and red Mustang GT driving on a scenic road.",
-      "imageUrl": "https://picsum.photos/seed/mustang1/1200/600",
-      "imageHint": "black red mustang"
+      "description": "A classic 1965 GT Ford Mustang in black and red.",
+      "imageUrl": "https://picsum.photos/seed/1965gt/1200/600",
+      "imageHint": "1965 mustang"
     },
     {
       "id": "gallery-1",
